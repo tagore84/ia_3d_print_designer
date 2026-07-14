@@ -1,0 +1,25 @@
+# Parámetros por defecto para la caja 50x40
+part_name: "caja_50x40"
+material: "PLA" # Opciones comunes: PLA, PETG, ASA, ABS
+
+# Configuración del laminador e impresión
+nozzle_mm: 0.4
+layer_height_mm: 0.20
+export_step: true
+export_stl: true
+
+# Configuración de geometría básica (dimensiones en mm)
+dimensions:
+  length_mm: 50.0
+  width_mm: 40.0
+  height_mm: 25.0
+  wall_thickness_mm: 2.0
+  corner_radius_mm: 3.0
+  bottom_chamfer_mm: 0.5
+
+# Configuración de tolerancias FDM recomendadas
+tolerances:
+  clearance_snug_mm: 0.20
+  clearance_loose_mm: 0.30
+  clearance_sliding_mm: 0.50
+  hole_diameter_compensation_mm: 0.25

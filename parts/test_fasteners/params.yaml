@@ -1,0 +1,34 @@
+part_name: "test_fasteners"
+material: "PLA"
+nozzle_mm: 0.4
+layer_height_mm: 0.12
+export_step: true
+export_stl: true
+
+bolt:
+  diameter_mm: 10.0
+  pitch_mm: 2.0
+  length_mm: 25.0
+  clearance_mm: 0.10
+
+nut:
+  diameter_mm: 10.0
+  pitch_mm: 2.0
+  thickness_mm: 8.0
+  clearance_mm: 0.15
+
+threaded_hole:
+  diameter_mm: 10.0
+  pitch_mm: 2.0
+  depth_mm: 15.0
+  clearance_mm: 0.15
+
+captive_nut:
+  size: "M5"
+  clearance_mm: 0.20
+  orientation: "radial"
+  pocket_shape: "hex"
+
+heatset_insert:
+  type: "M3"
+  tolerance_mm: 0.15

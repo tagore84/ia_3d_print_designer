@@ -1,0 +1,34 @@
+# Parámetros para tornillos y tuercas M3 imprimibles en 3D (Kit de Ensamblaje)
+part_name: "tornillo_tuerca_m3"
+material: "PLA"
+
+# Configuración de impresión
+nozzle_mm: 0.4
+layer_height_mm: 0.10      # Altura de capa recomendada de 0.10mm para roscas finas M3
+export_step: true
+export_stl: true
+
+# Dimensiones geométricas del tornillo (en mm)
+bolt:
+  outer_diameter_mm: 2.9     # Diámetro exterior (ligeramente inferior a 3.0mm para paso libre por agujero de 3.2mm)
+  core_diameter_mm: 2.3      # Diámetro de núcleo
+  thread_pitch_mm: 0.8       # Paso de rosca grueso para FDM (estándar M3 es 0.5mm)
+  thread_flat_tip_mm: 0.2    # Punta plana en el filete de la rosca
+  head_width_ff_mm: 5.5      # Ancho entre caras de cabeza hexagonal (estándar M3 es 5.5mm)
+  head_height_mm: 2.0        # Espesor de la cabeza del tornillo
+  neck_chamfer_mm: 0.5       # Chaflán de refuerzo de la unión cabeza-eje
+
+# Dimensiones de la tuerca (en mm)
+nut:
+  width_ff_mm: 5.5           # Ancho entre caras planas de la tuerca hexagonal (para alojamientos de 6.0mm)
+  thickness_mm: 2.4          # Espesor de la tuerca (para alojamientos de 3.0mm)
+  inner_diameter_mm: 3.1     # Diámetro interior del agujero de la tuerca (holgura de rosca)
+  groove_diameter_mm: 3.7    # Diámetro de fondo de rosca de la tuerca (holgura de rosca)
+
+# Configuración de cantidades para el kit
+kit:
+  short_length_mm: 8.0       # Longitud de tornillo corto
+  short_count: 6             # Cantidad de tornillos cortos para la pletina de la bandeja
+  long_length_mm: 12.0       # Longitud de tornillo largo
+  long_count: 6              # Cantidad de tornillos largos para soportes y repisas
+  nut_count: 12              # Cantidad de tuercas totales necesarias

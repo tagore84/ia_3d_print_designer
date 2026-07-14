@@ -1,0 +1,48 @@
+# Parámetros para el Trofeo de Pádel Paramétrico (AMS)
+part_name: "trofeo_padel"
+material: "PLA"
+
+# Configuración de impresión
+nozzle_mm: 0.4
+layer_height_mm: 0.20
+export_step: true
+export_stl: true
+
+# Dimensiones generales del pedestal (en mm)
+pedestal:
+  base_width_mm: 80.0       # Ancho de la base inferior (eje X)
+  base_depth_mm: 70.0       # Profundidad de la base inferior (eje Y)
+  top_width_mm: 70.0        # Ancho de la cara superior (eje X)
+  top_depth_mm: 60.0        # Profundidad de la cara superior (eje Y)
+  height_mm: 35.0           # Altura del pedestal (eje Z)
+  corner_fillet_mm: 4.0     # Redondeo en las aristas verticales
+  top_chamfer_mm: 2.0       # Chaflán en los bordes superiores
+  bottom_chamfer_mm: 0.5    # Chaflán anti-pie de elefante en la base
+
+# Dimensiones de la pala de pádel (en mm)
+racket:
+  thickness_mm: 8.0         # Espesor total de la pala (eje Y en ensamble, eje Z al imprimirla)
+  head_radius_mm: 38.0      # Radio de la cabeza redonda
+  head_height_mm: 76.0      # Altura de la cabeza (diámetro vertical)
+  throat_height_mm: 22.0    # Altura de la zona del cuello (transición)
+  handle_height_mm: 42.0    # Altura del mango (excluyendo la lengüeta)
+  handle_width_mm: 12.0     # Anchura del mango (eje X)
+  tab_height_mm: 15.0       # Longitud de la lengüeta de inserción dentro del pedestal
+  tab_width_mm: 8.0         # Anchura de la lengüeta
+  throat_opening_height_mm: 18.0 # Altura de la abertura triangular en el cuello
+  throat_opening_width_mm: 16.0  # Ancho de la base de la abertura triangular
+  hole_diameter_mm: 3.0     # Diámetro de los agujeros de la cara de la pala
+  hole_spacing_mm: 8.0      # Espaciado centro a centro entre agujeros
+  hole_margin_mm: 8.0       # Margen de seguridad desde el borde de la pala sin agujeros
+
+# Dimensiones de la pelota de pádel (en mm)
+ball:
+  diameter_mm: 24.0         # Diámetro de la pelota
+  embed_depth_mm: 2.0       # Profundidad de embutido dentro del pedestal para base sólida
+
+# Posicionamiento del ensamblaje (en mm, respecto al centro del pedestal)
+assembly:
+  racket_offset_x_mm: -15.0 # Desplazamiento X de la pala
+  racket_offset_y_mm: 0.0   # Desplazamiento Y de la pala
+  ball_offset_x_mm: 18.0    # Desplazamiento X de la pelota
+  ball_offset_y_mm: -5.0    # Desplazamiento Y de la pelota

@@ -1,0 +1,38 @@
+# Parámetros para la bandeja de router modular (Columna Central)
+part_name: "bandeja_router"
+material: "PLA"
+
+# Configuración de impresión
+nozzle_mm: 0.4
+layer_height_mm: 0.20
+export_step: true
+export_stl: true
+
+# Dimensiones generales del ensamblaje (en mm)
+dimensions:
+  total_width_mm: 390.0      # Ancho total (2 mitades de 195mm + soportes)
+  total_depth_mm: 250.0      # Profundidad de la bandeja
+  total_height_mm: 380.0     # Altura de los soportes laterales
+  wall_thickness_mm: 1.6     # Espesor de la base de la bandeja (4 capas)
+  lip_height_mm: 15.0        # Altura del labio/borde de la bandeja
+  vent_slot_width_mm: 8.0    # Ancho de las ranuras de ventilación
+  vent_slot_spacing_mm: 16.0 # Espaciado entre ranuras de ventilación
+
+# Parámetros del soporte lateral (Espina Dorsal)
+supports:
+  bracket_width_mm: 10.0     # Grosor de la estructura del soporte lateral (eje X)
+  bracket_depth_mm: 250.0    # Profundidad total del soporte lateral (coincide con bandeja)
+  bracket_height_mm: 380.0   # Altura total (dividida en 2 partes de 190mm)
+  spine_width_y_mm: 20.0     # Ancho de la columna vertical central (eje Y)
+  foot_height_mm: 10.0       # Altura del pie inferior estabilizador
+  ledge_inward_mm: 10.0      # Ancho de la repisa continua de soporte hacia el interior
+  ledge_height_mm: 10.0      # Altura/espesor del brazo de soporte horizontal
+  connect_overlap_mm: 25.0   # Longitud de la junta modular superpuesta (half-lap)
+
+# Parámetros de conexión y tornillería
+tolerances:
+  clearance_snug_mm: 0.20    # Holgura de encajes de las juntas modulares
+  clearance_loose_mm: 0.35   # Holgura de deslizamiento
+  m3_screw_diameter_mm: 3.2  # Diámetro de agujero para tornillo M3 (pasante)
+  m3_nut_width_mm: 5.5       # Ancho de la tuerca M3 hexagonal
+  m3_nut_depth_mm: 2.4       # Grosor de la tuerca M3

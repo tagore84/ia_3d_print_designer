@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema operativo
+.DS_Store
+
+# Salidas generadas por FreeCAD (regenerables desde las macros)
+# Se conservan las previews para poder ver las piezas en GitHub.
+# Se ignora el contenido (output/*) y no el directorio (output/), porque git
+# no aplica negaciones dentro de directorios ignorados.
+**/output/*
+!**/output/preview.png
+*.stl
+*.step
+*.FCStd
+*.FCBak
+*.FCStd1
+
+# G-code y proyectos del slicer
+*.gcode
+*.3mf
+
+# Entorno local
+.env

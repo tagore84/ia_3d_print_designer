@@ -1,0 +1,20 @@
+# Perfil de la impresora objetivo del framework.
+#
+# Edita este fichero para adaptar el framework a otra impresora FDM:
+# los scripts de validación y las plantillas leen de aquí los límites
+# de volumen y los parámetros por defecto.
+#
+# Formato: clave: valor en una sola línea (sin anidamiento), para poder
+# leerlo sin dependencias externas desde el Python embebido de FreeCAD.
+#
+# Nota: la documentación de docs/ (p. ej. docs/bambulab-p1s.md) está
+# escrita para la impresora por defecto. Si usas otra impresora, genera
+# tu propia documentación equivalente.
+
+printer_name: BambuLab P1S
+technology: FDM
+build_volume_x_mm: 256
+build_volume_y_mm: 256
+build_volume_z_mm: 256
+nozzle_diameter_mm: 0.4
+layer_height_mm: 0.2
